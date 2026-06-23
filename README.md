@@ -1,33 +1,61 @@
 # Haresh Frontend
 
-A Next.js frontend for an AI-assisted web application.
+Next.js frontend for an AI-assisted web application.
 
-## Purpose
+## Overview
 
-This frontend pairs with an AI-assisted backend and demonstrates a modern TypeScript web UI. The main purpose is showing frontend structure for a practical AI-enabled app.
+This repository is the frontend half of an AI-assisted product. It demonstrates a modern TypeScript/Next.js UI that can connect to a Python backend for AI features, image analysis, and assistant-style workflows.
+
+Live demo: [haresh-frontend.vercel.app](https://haresh-frontend.vercel.app)
+
+Backend: [haresh-backend](https://github.com/abubakarkhanlakhwera/haresh-backend)
 
 ## What This Shows
 
-- Next.js frontend organization
-- TypeScript app structure
-- Frontend/backend product pairing
+- Next.js app structure
+- TypeScript frontend development
+- Frontend/backend product separation
+- Deployment-ready project shape for Vercel
+- AI-product UI direction
 
-## Stack
+## Tech Stack
 
-- Next.js
+- Next.js 16
+- React 19
 - TypeScript
-- React
+- Tailwind CSS
 
-## Status / Safety Note
+## Getting Started
 
-Review privacy before promoting because the name/content may relate to client-style work.
+```bash
+npm install
+npm run dev
+```
 
-## Next Improvements
+Build for production:
 
-- Replace starter sections with screenshots
-- Document the main user journey
-- Link to backend only if safe
+```bash
+npm run build
+npm start
+```
+
+## Environment Variables
+
+Create `.env.local` for local development when connecting to the backend:
+
+```text
+NEXT_PUBLIC_API_BASE_URL=
+```
+
+## Roadmap
+
+- Add screenshots of the main user flow
+- Document backend API contracts
+- Add loading, error, and empty states for AI responses
+- Add tests for core UI flows
+- Add accessibility checks before production promotion
 
 ## Author
 
-Abubakar Khan Lakhwera
+Muhammad AbuBakar Siddique
+Portfolio: [abees.me](https://abees.me)
